@@ -1,0 +1,21 @@
+name: HoeLand
+version: '2.0.0-beta.6'
+main: dev.hoeland.HoeLand
+api-version: '1.13'
+description: 木锄两点圈地、粒子边界、领地规则和访客权限管理
+commands:
+  home:
+    description: 打开领地管理菜单
+    usage: /home
+  homeadmin:
+    description: 打开领地管理后台
+    usage: /homeadmin
+    permission: hoeland.admin
+    permission-message: §c你没有权限使用该命令。
+permissions:
+  hoeland.claim:
+    description: 允许使用木锄创建领地
+    default: true
+  hoeland.admin:
+    description: 打开管理后台、设置玩家上限、绕过操作保护及删除他人领地
+    default: op

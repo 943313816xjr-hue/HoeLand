@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id":"hoeland",
+  "version":"2.0.0-beta.6",
+  "name":"HoeLand 木锄圈地",
+  "description":"木锄两点圈地、粒子边框、成员权限、访客保护及领地规则。使用 /home 管理。",
+  "environment":"*",
+  "entrypoints":{"client":["dev.hoeland.client.HomeClient"],"main":["dev.hoeland.HoeLand"]},
+  "mixins":["hoeland.mixins.json"],
+  "depends":{"fabricloader":">=0.17.0","fabric-api":"*","minecraft":"1.21.10","java":">=21"}
+}

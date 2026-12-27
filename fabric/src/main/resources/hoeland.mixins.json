@@ -1,0 +1,8 @@
+{
+  "required":true,
+  "minVersion":"0.8",
+  "package":"dev.hoeland.mixin",
+  "compatibilityLevel":"JAVA_21",
+  "mixins":["Spawn","Blast","Fire","Lava","Flow","Piston","Place","Bucket","Soil","Plate","Grief","Dragon","EnderPlace","EnderPickup","Potions"],
+  "injectors":{"defaultRequire":1}
+}

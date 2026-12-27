@@ -1,0 +1,19 @@
+# 修改后重启服务器。已保存的领地不会随限额改变。
+# 允许新建领地的世界名。空列表代表所有世界。例如 [world, world_nether]
+allowed-worlds: []
+# 每人跨世界合计上限
+max-claims: 5
+# X、Y、Z 每条边的方块数上限，允许 1 到 512
+max-side: 128
+max-volume: 262144
+# 第一个选点的有效期
+selection-seconds: 120
+# 仅选地者可见。客户端粒子设置可能影响显示。
+particles:
+  enabled: true
+  duration-seconds: 12
+  interval-ticks: 8
+  # 每位玩家每次刷新最多显示的粒子数，允许 32 到 512
+  budget: 160
+# 关闭后仍可保存领地和设置，但环境规则、信任与陌生玩家权限均不执行。
+protection: true

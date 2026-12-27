@@ -1,0 +1,11 @@
+{
+  "allowed-worlds": [],
+  "max-claims": 5,
+  "max-side": 128,
+  "max-volume": 262144,
+  "selection-seconds": 120,
+  "particles": {"enabled":true, "duration-seconds":12, "interval-ticks":8, "budget":160},
+  "protection": true,
+  "claim-players": [],
+  "extra-admins": []
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hoeland_ui",
+  "version": "2.0.0-beta.6+ui.1",
+  "name": "HoeLand UI",
+  "description": "连接 HoeLand 服务器时使用分栏菜单和改名弹窗。仅客户端。",
+  "environment": "client",
+  "entrypoints": {"client": ["dev.hoeland.client.HomeClient"]},
+  "depends": {"fabricloader": ">=0.17.0", "fabric-api": "*", "minecraft": "1.21.10", "java": ">=21"},
+  "breaks": {"hoeland": "*"}
+}
